@@ -1,9 +1,9 @@
 {
-  "date": "2026-11-30",
-  "generated_at": "2026-11-30 22:59 IST",
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01 04:53 IST",
   "alert_active": false,
-  "peak_slot": 3,
-  "peak_probability": 0.0016,
+  "peak_slot": 0,
+  "peak_probability": 0.0,
   "model_version": "v5_temporal_v4_ensemble",
   "slots": [
     {
@@ -17,11 +17,11 @@
       "source": "gfs+upperair",
       "model_used": "nowcast_slot0_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
-      "raw_probability": 0.0007,
+      "raw_probability": 0.0002,
       "cape": 0.0,
-      "k_index": 3.4,
-      "lifted_index": 6.06,
-      "totals_totals": 34.2,
+      "k_index": -7.5,
+      "lifted_index": 7.37,
+      "totals_totals": 33.0,
       "regime_adjustment": 1.0,
       "prob_delta": 0.0,
       "trend": "stable",
@@ -39,11 +39,11 @@
       "source": "gfs+upperair",
       "model_used": "nowcast_slot1_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
-      "raw_probability": 0.0004,
+      "raw_probability": 0.0002,
       "cape": 0.0,
-      "k_index": -7.8,
-      "lifted_index": 8.59,
-      "totals_totals": 31.1,
+      "k_index": -6.5,
+      "lifted_index": 6.54,
+      "totals_totals": 32.0,
       "regime_adjustment": 1.0,
       "prob_delta": 0.0,
       "trend": "stable",
@@ -58,14 +58,14 @@
       "ts_predicted": false,
       "threshold": 0.16,
       "primary": true,
-      "source": "gfs+upperair",
+      "source": "gfs",
       "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
-      "raw_probability": 0.0008,
+      "raw_probability": 0.0013,
       "cape": 0.0,
-      "k_index": -12.7,
-      "lifted_index": 7.38,
-      "totals_totals": 30.2,
+      "k_index": -7.5,
+      "lifted_index": 7.37,
+      "totals_totals": 33.0,
       "regime_adjustment": 1.0,
       "prob_delta": 0.0,
       "trend": "stable",
@@ -76,44 +76,44 @@
       "slot": 3,
       "label": "Evening",
       "time": "1801-2400 IST",
-      "ts_probability": 0.0016,
+      "ts_probability": 0.0,
       "ts_predicted": false,
       "threshold": 0.39,
       "primary": false,
-      "source": "model_defaults",
+      "source": "gfs",
       "model_used": "nowcast_slot3_xgb_v6_temporal.pkl",
       "model_version": "v6_temporal",
-      "raw_probability": 0.0022,
+      "raw_probability": 0.0008,
       "cape": 0.0,
-      "k_index": 30.0,
-      "lifted_index": -2.0,
-      "totals_totals": 44.0,
+      "k_index": -7.5,
+      "lifted_index": 7.37,
+      "totals_totals": 33.0,
       "regime_adjustment": 1.0,
-      "prob_delta": 0.0016,
+      "prob_delta": -0.0016,
       "trend": "stable",
-      "trend_diff": 0.002,
-      "prev_probability": 0
+      "trend_diff": -0.002,
+      "prev_probability": 0.002
     }
   ],
   "met_parameters": {
     "ua_cape_jkg": 0.0,
     "ua_cape_raw": 0.0,
-    "ua_k_index": -12.7,
-    "ua_lifted_index": 7.38,
-    "ua_totals_totals": 30.2,
-    "ERA5_u_500hPa": -1.1029272079467773,
-    "ERA5_v_500hPa": -2.1185643672943115,
-    "ERA5_u_850hPa": -2.8136377334594727,
-    "ERA5_v_850hPa": -3.3304343223571777,
+    "ua_k_index": -7.5,
+    "ua_lifted_index": 7.37,
+    "ua_totals_totals": 33.0,
+    "ERA5_u_500hPa": 1.051477074623108,
+    "ERA5_v_500hPa": -2.476806640625,
+    "ERA5_u_850hPa": -5.625368595123291,
+    "ERA5_v_850hPa": 0.05021728575229645,
     "instability_level": "Stable"
   },
   "satellite": {
     "himawari9": {
-      "timestamp_utc": "2026-11-30T17:20:00",
-      "timestamp_ist": "2026-11-30T22:50:00",
-      "vobl_bt_celsius": 13.8,
-      "min_bt_50km": 12.54,
-      "mean_bt_50km": 14.13,
+      "timestamp_utc": "2026-11-30T23:10:00",
+      "timestamp_ist": "2026-12-01T04:40:00",
+      "vobl_bt_celsius": 12.48,
+      "min_bt_50km": 11.34,
+      "mean_bt_50km": 12.59,
       "cold_pixels_count": 0,
       "storm_detected": false,
       "alert_level": "GREEN",
@@ -124,19 +124,6 @@
       "available": true
     },
     "history": [
-      {
-        "timestamp_utc": "2026-11-29T14:30:00",
-        "timestamp_ist": "2026-11-29T20:00:00",
-        "vobl_bt_celsius": -43.08,
-        "min_bt_50km": -43.8,
-        "mean_bt_50km": -16.46,
-        "cold_pixels_count": 23,
-        "storm_detected": true,
-        "nearest_pixel_dist_km": 2.17,
-        "threshold_celsius": -40.0,
-        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
-        "bt_trend_1h": null
-      },
       {
         "timestamp_utc": "2026-11-29T18:30:00",
         "timestamp_ist": "2026-11-30T00:00:00",
@@ -201,54 +188,55 @@
         "threshold_celsius": -40.0,
         "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
         "bt_trend_1h": null
+      },
+      {
+        "timestamp_utc": "2026-11-30T23:10:00",
+        "timestamp_ist": "2026-12-01T04:40:00",
+        "vobl_bt_celsius": 12.48,
+        "min_bt_50km": 11.34,
+        "mean_bt_50km": 12.59,
+        "cold_pixels_count": 0,
+        "storm_detected": false,
+        "nearest_pixel_dist_km": null,
+        "threshold_celsius": -40.0,
+        "data_source": "Himawari-9 Band 13 (10.4um) via NOAA AWS S3",
+        "bt_trend_1h": null
       }
     ]
   },
-  "gfs_tmax_c": 33.9,
-  "gfs_tmin_c": 21.9,
+  "gfs_tmax_c": 25.3,
+  "gfs_tmin_c": 16.6,
   "gfs_rainfall_mm": 0.0,
-  "gfs_valid_date": "30 Nov 2026",
-  "gfs_cycle": "N/A",
+  "gfs_valid_date": "01 Dec 2026",
+  "gfs_cycle": "2026-11-30 06Z f012",
   "convective_initiation": {
     "instability_score": 0.0,
-    "initiation_status": "POST-CONVECTIVE",
-    "initiation_message": "Next peak window in 14.0h (tomorrow 1300 IST)",
+    "initiation_status": "PRE-CONVECTIVE",
+    "initiation_message": "Peak convective window in 8.1h (1300\u20131800 IST)",
     "initiation_risk": "MINIMAL",
-    "hours_to_peak": 14.0,
+    "hours_to_peak": 8.1,
     "cape_now": 0.0,
-    "ki_now": -12.69,
-    "li_now": 7.38,
-    "tt_now": 30.17,
-    "srh_0_3km": null,
-    "ehi": null,
-    "brn": null,
+    "ki_now": -6.49,
+    "li_now": 6.54,
+    "tt_now": 32.01,
+    "srh_0_3km": -0.56,
+    "ehi": 0.0,
+    "brn": 0.0,
     "cape_tendency_jkgh": null,
     "cape_trend": "STEADY",
     "monsoon_regime": "NEUTRAL",
     "regime_thresh_factor": 1.0,
     "peak_window_ist": "1300\u20131800 IST",
-    "computed_at": "2026-11-30 22:59 IST"
+    "computed_at": "2026-12-01 04:53 IST"
   },
   "multiday_outlook": [
-    {
-      "date": "2026-11-30",
-      "day_label": "Tomorrow",
-      "cape": 0.0,
-      "k_index": -8.15,
-      "lifted_index": 5.46,
-      "totals_totals": 34.51,
-      "instability_score": 0.0,
-      "ts_probability_slot2": 0.0,
-      "risk_level": "MINIMAL",
-      "peak_window": "1300\u20131800 IST"
-    },
     {
       "date": "2026-12-01",
       "day_label": "Tomorrow",
       "cape": 0.0,
-      "k_index": -6.78,
-      "lifted_index": 4.3,
-      "totals_totals": 34.88,
+      "k_index": 1.1,
+      "lifted_index": 4.26,
+      "totals_totals": 36.97,
       "instability_score": 0.0,
       "ts_probability_slot2": 0.0,
       "risk_level": "MINIMAL",
@@ -257,12 +245,12 @@
     {
       "date": "2026-12-02",
       "day_label": "Day+2",
-      "cape": 25.0,
-      "k_index": 23.33,
-      "lifted_index": 0.6,
-      "totals_totals": 39.66,
-      "instability_score": 5.5,
-      "ts_probability_slot2": 0.033,
+      "cape": 170.0,
+      "k_index": 25.95,
+      "lifted_index": 0.79,
+      "totals_totals": 40.38,
+      "instability_score": 12.7,
+      "ts_probability_slot2": 0.076,
       "risk_level": "MINIMAL",
       "peak_window": "1300\u20131800 IST"
     }
@@ -270,51 +258,51 @@
   "analogs": {
     "top_5": [
       {
-        "date": "2016-11-24",
+        "date": "2016-01-31",
         "cape": 0.0,
-        "k_index": -12.6,
-        "lifted_index": 8.06,
+        "k_index": -7.4,
+        "lifted_index": 6.84,
+        "thunderstorm": false,
+        "month": 1
+      },
+      {
+        "date": "2016-11-30",
+        "cape": 0.0,
+        "k_index": -5.1,
+        "lifted_index": 6.02,
         "thunderstorm": false,
         "month": 11
       },
       {
-        "date": "2016-11-25",
+        "date": "2018-11-13",
         "cape": 0.0,
-        "k_index": -12.7,
-        "lifted_index": 5.66,
+        "k_index": -5.5,
+        "lifted_index": 5.71,
         "thunderstorm": false,
         "month": 11
       },
       {
-        "date": "2017-12-28",
+        "date": "2018-12-17",
         "cape": 0.0,
-        "k_index": -10.8,
-        "lifted_index": 6.19,
+        "k_index": -3.6,
+        "lifted_index": 6.76,
         "thunderstorm": false,
         "month": 12
       },
       {
-        "date": "2016-12-24",
+        "date": "2016-01-04",
         "cape": 0.0,
-        "k_index": -14.0,
-        "lifted_index": 5.98,
+        "k_index": -8.4,
+        "lifted_index": 5.61,
         "thunderstorm": false,
-        "month": 12
-      },
-      {
-        "date": "2016-11-26",
-        "cape": 0.0,
-        "k_index": -15.5,
-        "lifted_index": 6.26,
-        "thunderstorm": false,
-        "month": 11
+        "month": 1
       }
     ],
     "ts_rate": 0.0,
     "query_cape": 0.0,
-    "query_ki": -12.69,
-    "query_li": 7.38,
-    "computed_at": "2026-11-30 22:59 IST"
+    "query_ki": -6.49,
+    "query_li": 6.54,
+    "computed_at": "2026-12-01 04:53 IST"
   },
   "airport_impact": {
     "total_departures_today": 143,
@@ -350,13 +338,13 @@
       {
         "slot": 3,
         "label": "Evening",
-        "ts_probability": 0.0016,
+        "ts_probability": 0,
         "departures": 38,
         "disrupted_est": 0,
-        "impact_pct": 0.1
+        "impact_pct": 0.0
       }
     ],
-    "computed_at": "2026-11-30 22:59 IST"
+    "computed_at": "2026-12-01 04:53 IST"
   },
   "synoptic_regime": {
     "regime_id": "R1",
@@ -366,10 +354,10 @@
     "description": "Dry thermal low baseline, low storm occurrence",
     "color": "green",
     "cape_used": 0.0,
-    "ki_used": -12.69,
-    "t2m_c": 28.0,
-    "month": 11,
-    "computed_at": "2026-11-30 22:59 IST"
+    "ki_used": -6.49,
+    "t2m_c": 18.6,
+    "month": 12,
+    "computed_at": "2026-12-01 04:53 IST"
   },
   "verification": {
     "pod": 0.0,
@@ -414,378 +402,382 @@
     "0": {
       "slot": 0,
       "model_used": "nowcast_slot0_xgb_v6_temporal.pkl",
-      "prob": 0.0003,
+      "prob": 0.0005,
       "threshold": 0.12,
       "base_value": 2.3716,
       "top_features": [
         {
           "feature": "CAPE",
-          "shap": -1.06371,
+          "shap": -0.96561,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "K_INDEX",
-          "shap": -0.80101,
-          "value": 3.3806,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "LIFTED_INDEX",
-          "shap": -0.73274,
-          "value": 6.0602,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "TOTALS_TOTALS",
-          "shap": -0.6925,
-          "value": 34.2245,
-          "direction": "decreases_risk"
-        },
-        {
           "feature": "MIN_3d_avg",
-          "shap": -0.64405,
+          "shap": -0.70837,
           "value": 20.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "DRNRF",
-          "shap": -0.61398,
+          "shap": -0.65772,
           "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "K_INDEX",
+          "shap": -0.6332,
+          "value": 30.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "wet_bulb_potential_temp",
-          "shap": -0.60354,
+          "shap": -0.58917,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "ERA5_q_500hPa",
-          "shap": -0.47847,
-          "value": 0.0008,
+          "feature": "TOTALS_TOTALS",
+          "shap": -0.5831,
+          "value": 44.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "LIFTED_INDEX",
+          "shap": -0.54886,
+          "value": -2.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "RF",
-          "shap": -0.39506,
+          "shap": -0.42451,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "ERA5_T2M",
-          "shap": -0.37881,
-          "value": 292.433,
+          "feature": "slot_month_clim",
+          "shap": -0.36857,
+          "value": 0.02,
           "direction": "decreases_risk"
         },
         {
-          "feature": "PRECIP_WATER",
-          "shap": -0.35293,
-          "value": 18.3044,
+          "feature": "ERA5_SP",
+          "shap": -0.35995,
+          "value": 91500.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "rf_std_7d",
+          "shap": -0.353,
+          "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "LABEL_lag1",
-          "shap": -0.33489,
+          "shap": -0.33645,
           "value": 0.0,
           "direction": "decreases_risk"
         }
       ],
-      "computed_at": "2026-11-30 10:02 IST"
+      "computed_at": "2026-11-30 22:59 IST"
     },
     "1": {
       "slot": 1,
       "model_used": "nowcast_slot1_xgb_v6_temporal.pkl",
-      "prob": 0.0002,
+      "prob": 0.0007,
       "threshold": 0.1,
       "base_value": 3.7014,
       "top_features": [
         {
           "feature": "CAPE",
-          "shap": -0.84744,
-          "value": 0.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "ts_any_yesterday",
-          "shap": -0.74661,
-          "value": 0.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "rf_std_7d",
-          "shap": -0.74183,
+          "shap": -0.93046,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "RF",
-          "shap": -0.72938,
+          "shap": -0.83705,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "TOTALS_TOTALS",
-          "shap": -0.70152,
-          "value": 34.2245,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "ERA5_u_700hPa",
-          "shap": -0.67895,
-          "value": -3.0817,
+          "feature": "rf_std_7d",
+          "shap": -0.76527,
+          "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "DRNRF",
-          "shap": -0.65033,
+          "shap": -0.71549,
+          "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "ts_any_yesterday",
+          "shap": -0.70953,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "ERA5_CAPE",
-          "shap": -0.61385,
-          "value": 0.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "MIN_lag1",
-          "shap": -0.53434,
-          "value": 20.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "ERA5_v_500hPa",
-          "shap": -0.51232,
-          "value": -2.1878,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "K_INDEX",
-          "shap": -0.50216,
-          "value": 3.3806,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "ERA5_t_500hPa",
-          "shap": -0.44727,
-          "value": 269.8589,
-          "direction": "decreases_risk"
-        }
-      ],
-      "computed_at": "2026-11-30 10:02 IST"
-    },
-    "2": {
-      "slot": 2,
-      "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
-      "prob": 0.0015,
-      "threshold": 0.13,
-      "base_value": 1.4007,
-      "top_features": [
-        {
-          "feature": "K_INDEX",
-          "shap": -1.20927,
-          "value": 3.3806,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "CAPE",
-          "shap": -1.03615,
+          "shap": -0.65601,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "TOTALS_TOTALS",
-          "shap": -0.93472,
-          "value": 34.2245,
+          "shap": -0.62297,
+          "value": 44.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "ERA5_T2M",
-          "shap": 0.6489,
-          "value": 292.433,
-          "direction": "increases_risk"
-        },
-        {
-          "feature": "ERA5_q_500hPa",
-          "shap": -0.48631,
-          "value": 0.0008,
+          "feature": "K_INDEX",
+          "shap": -0.62008,
+          "value": 30.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "ERA5_CAPE",
-          "shap": -0.47774,
-          "value": 0.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "SSH",
-          "shap": -0.34787,
-          "value": 300.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "LIFTED_INDEX",
-          "shap": -0.33944,
-          "value": 6.0602,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "doy_cos",
-          "shap": -0.33199,
-          "value": 0.861,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "PRECIP_WATER",
-          "shap": -0.31653,
-          "value": 18.3044,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "MIN",
-          "shap": -0.29513,
+          "feature": "MIN_lag1",
+          "shap": -0.55194,
           "value": 20.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "RF_3d",
-          "shap": -0.28782,
+          "feature": "ERA5_V10",
+          "shap": -0.49663,
+          "value": 1.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "wet_bulb_potential_temp",
+          "shap": -0.47509,
           "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "ERA5_SP",
+          "shap": -0.38095,
+          "value": 91500.0,
           "direction": "decreases_risk"
         }
       ],
-      "computed_at": "2026-11-30 10:02 IST"
+      "computed_at": "2026-11-30 22:59 IST"
+    },
+    "2": {
+      "slot": 2,
+      "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
+      "prob": 0.0008,
+      "threshold": 0.13,
+      "base_value": 1.4007,
+      "top_features": [
+        {
+          "feature": "CAPE",
+          "shap": -1.26773,
+          "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "K_INDEX",
+          "shap": -1.17653,
+          "value": 30.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "ERA5_v_850hPa",
+          "shap": -0.65526,
+          "value": 2.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "ERA5_CAPE",
+          "shap": -0.64371,
+          "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "TOTALS_TOTALS",
+          "shap": -0.42385,
+          "value": 44.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "DOY_cos",
+          "shap": -0.35769,
+          "value": 0.861,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "ERA5_U10",
+          "shap": -0.31715,
+          "value": -2.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "RF_3d",
+          "shap": -0.31209,
+          "value": 0.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "EVP",
+          "shap": -0.30163,
+          "value": 5.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "doy",
+          "shap": -0.28252,
+          "value": 334.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "SSH",
+          "shap": -0.26861,
+          "value": 300.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "MIN",
+          "shap": -0.26301,
+          "value": 20.0,
+          "direction": "decreases_risk"
+        }
+      ],
+      "computed_at": "2026-11-30 22:59 IST"
     },
     "3": {
       "slot": 3,
       "model_used": "nowcast_slot3_xgb_v6_temporal.pkl",
-      "prob": 0.0011,
+      "prob": 0.0022,
       "threshold": 0.12,
       "base_value": 3.0765,
       "top_features": [
         {
           "feature": "K_INDEX",
-          "shap": -1.32709,
-          "value": 3.3806,
+          "shap": -1.25941,
+          "value": 30.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "LIFTED_INDEX",
-          "shap": -0.92305,
-          "value": 6.0602,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "TOTALS_TOTALS",
-          "shap": -0.81154,
-          "value": 34.2245,
+          "shap": -1.04345,
+          "value": -2.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "MIN",
-          "shap": -0.76141,
+          "shap": -0.8171,
           "value": 20.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "CAPE",
-          "shap": -0.71402,
+          "shap": -0.72664,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "ERA5_CAPE",
-          "shap": -0.56158,
+          "shap": -0.59209,
           "value": 0.0,
-          "direction": "decreases_risk"
-        },
-        {
-          "feature": "ERA5_q_500hPa",
-          "shap": -0.44267,
-          "value": 0.0008,
           "direction": "decreases_risk"
         },
         {
           "feature": "ERA5_T2M",
-          "shap": -0.41992,
-          "value": 292.433,
+          "shap": -0.35817,
+          "value": 299.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "TOTALS_TOTALS",
+          "shap": -0.34498,
+          "value": 44.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "wet_bulb_potential_temp",
-          "shap": -0.3515,
+          "shap": -0.3375,
           "value": 0.0,
           "direction": "decreases_risk"
         },
         {
-          "feature": "ERA5_D2M",
-          "shap": -0.34358,
-          "value": 288.2181,
+          "feature": "EVP",
+          "shap": -0.31241,
+          "value": 5.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "ERA5_SP",
-          "shap": -0.33023,
-          "value": 92029.2656,
+          "shap": -0.28994,
+          "value": 91500.0,
           "direction": "decreases_risk"
         },
         {
           "feature": "MIN_3d_avg",
-          "shap": -0.32417,
+          "shap": -0.27491,
           "value": 20.0,
+          "direction": "decreases_risk"
+        },
+        {
+          "feature": "DRNRF",
+          "shap": -0.26992,
+          "value": 0.0,
           "direction": "decreases_risk"
         }
       ],
-      "computed_at": "2026-11-30 10:02 IST"
+      "computed_at": "2026-11-30 22:59 IST"
     }
   },
   "metar": {
     "station": "VOBL",
-    "obs_time": "2026-11-30T17:00:00.000Z",
-    "temp_c": 19,
+    "obs_time": "2026-11-30T23:00:00.000Z",
+    "temp_c": 15,
     "dewpoint_c": 15,
-    "rh_pct": 77.6,
-    "wind_dir": 80,
+    "rh_pct": 100.0,
+    "wind_dir": 70,
     "wind_speed_kt": 6,
     "wind_gust_kt": null,
-    "visibility_sm": 3.73,
-    "visibility_km": 6.0,
-    "altimeter_hpa": 1021,
-    "flight_category": "MVFR",
-    "wx_string": "",
-    "sky_cover": [],
+    "visibility_sm": 0.16,
+    "visibility_km": 0.3,
+    "altimeter_hpa": 1019,
+    "flight_category": "LIFR",
+    "wx_string": "FG",
+    "sky_cover": [
+      {
+        "cover": "BKN",
+        "base_ft": 300
+      }
+    ],
     "thunderstorm_present": false,
-    "raw": "METAR VOBL 301700Z 08006KT 6000 NSC 19/15 Q1021 TEMPO 5000 HZ",
-    "fetched_utc": "2026-11-30T17:29:41Z"
+    "raw": "METAR VOBL 302300Z COR 07006KT 0250 R09R/0600 R09L/1800 FG BKN003 15/15 Q1019 NOSIG",
+    "fetched_utc": "2026-11-30T23:23:36Z"
   },
   "sigmet_bulletin": null,
   "pipeline_health": {
-    "generated_at_utc": "2026-11-30T17:29:33Z",
-    "generated_at_ist": "2026-11-30 22:59 IST",
+    "generated_at_utc": "2026-11-30T23:23:36Z",
+    "generated_at_ist": "2026-12-01 04:53 IST",
     "components": {
       "gfs": {
-        "status": "MISSING",
-        "cycle": "N/A",
-        "fetched_utc": "",
-        "staleness": "UNKNOWN",
-        "rows": 0
+        "status": "OK",
+        "cycle": "2026-11-30 06Z f012",
+        "fetched_utc": "2026-11-30 17:29",
+        "staleness": "FRESH",
+        "rows": 2
       },
       "himawari9": {
         "status": "OK",
-        "timestamp_utc": "2026-11-30T17:20:00",
+        "timestamp_utc": "2026-11-30T23:10:00",
         "storm_detected": false,
-        "min_bt_50km": 12.54,
+        "min_bt_50km": 11.34,
         "staleness": "UNKNOWN"
       },
       "upper_air": {
         "status": "OK",
         "slots_available": [
           0,
-          1,
-          2
+          1
         ],
-        "n_slots": 3
+        "n_slots": 2
       },
       "metar": {
         "status": "OK"
