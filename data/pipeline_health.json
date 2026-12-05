@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-04T23:11:56Z",
-  "generated_at_ist": "2026-12-05 04:41 IST",
+  "generated_at_utc": "2026-12-05T00:13:45Z",
+  "generated_at_ist": "2026-12-05 05:43 IST",
   "components": {
     "gfs": {
       "status": "OK",
       "cycle": "2026-12-04 12Z f012",
-      "fetched_utc": "2026-12-04 23:11",
+      "fetched_utc": "2026-12-05 00:13",
       "staleness": "FRESH",
       "rows": 1
     },
     "himawari9": {
       "status": "OK",
-      "timestamp_utc": "2026-12-04T23:00:00",
+      "timestamp_utc": "2026-12-05T00:00:00",
       "storm_detected": false,
-      "min_bt_50km": -6.5,
+      "min_bt_50km": -23.8,
       "staleness": "UNKNOWN"
     },
     "upper_air": {
