@@ -1987,3 +1987,7 @@ date,slot,slot_label,probability,predicted,threshold,model_version,issued_at,cap
 2026-12-07,1,0.0,0,0.15,nowcast_slot1_xgb_v6_temporal.pkl,v6_temporal,gfs+upperair,0.0,-14.6,8.86,28.5
 2026-12-07,2,0.0,0,0.16,nowcast_slot2_xgb_v6_temporal.pkl,v6_temporal,gfs+upperair,0.0,-7.7,8.8,29.2
 2026-12-07,3,0.0016,0,0.39,nowcast_slot3_xgb_v6_temporal.pkl,v6_temporal,model_defaults,0.0,30.0,-2.0,44.0
+2026-12-08,0,0.0,0,0.24,nowcast_slot0_xgb_v6_temporal.pkl,v6_temporal,gfs+upperair,0.0,-5.7,8.39,30.7
+2026-12-08,1,0.0,0,0.15,nowcast_slot1_xgb_v6_temporal.pkl,v6_temporal,gfs+upperair,0.0,-20.5,9.36,16.5
+2026-12-08,2,0.0,0,0.16,nowcast_slot2_xgb_v6_temporal.pkl,v6_temporal,gfs,0.0,-5.7,8.39,30.7
+2026-12-08,3,0.0,0,0.39,nowcast_slot3_xgb_v6_temporal.pkl,v6_temporal,gfs,0.0,-5.7,8.39,30.7
