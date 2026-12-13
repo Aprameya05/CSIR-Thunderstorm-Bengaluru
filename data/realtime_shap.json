@@ -2,84 +2,84 @@
   "0": {
     "slot": 0,
     "model_used": "nowcast_slot0_xgb_v6_temporal.pkl",
-    "prob": 0.0003,
+    "prob": 0.0002,
     "threshold": 0.12,
     "base_value": 2.3716,
     "top_features": [
       {
         "feature": "CAPE",
-        "shap": -1.03554,
+        "shap": -0.97713,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "K_INDEX",
-        "shap": -0.76423,
-        "value": -8.0854,
+        "shap": -0.71647,
+        "value": 1.4589,
         "direction": "decreases_risk"
       },
       {
         "feature": "TOTALS_TOTALS",
-        "shap": -0.71878,
-        "value": 27.3459,
+        "shap": -0.68483,
+        "value": 37.8353,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "LIFTED_INDEX",
+        "shap": -0.60985,
+        "value": 4.3104,
         "direction": "decreases_risk"
       },
       {
         "feature": "MIN_3d_avg",
-        "shap": -0.60789,
+        "shap": -0.59783,
         "value": 20.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "DRNRF",
-        "shap": -0.59556,
+        "shap": -0.58189,
         "value": 0.0,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "LIFTED_INDEX",
-        "shap": -0.57446,
-        "value": 8.2506,
         "direction": "decreases_risk"
       },
       {
         "feature": "wet_bulb_potential_temp",
-        "shap": -0.54269,
+        "shap": -0.55296,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_u_700hPa",
-        "shap": -0.49475,
-        "value": -4.8835,
-        "direction": "decreases_risk"
-      },
-      {
         "feature": "ERA5_q_500hPa",
-        "shap": -0.45684,
-        "value": 0.0005,
+        "shap": -0.41786,
+        "value": 0.0002,
         "direction": "decreases_risk"
       },
       {
         "feature": "RF",
-        "shap": -0.45314,
+        "shap": -0.4129,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_T2M",
-        "shap": -0.41841,
-        "value": 289.51,
+        "shap": -0.40662,
+        "value": 291.3739,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "rf_std_7d",
+        "shap": -0.34213,
+        "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "slot_month_clim",
-        "shap": -0.33958,
+        "shap": -0.33324,
         "value": 0.02,
         "direction": "decreases_risk"
       }
     ],
-    "computed_at": "2026-12-13 15:49 IST"
+    "computed_at": "2026-12-14 01:55 IST"
   },
   "1": {
     "slot": 1,
@@ -89,242 +89,242 @@
     "base_value": 3.7014,
     "top_features": [
       {
-        "feature": "ERA5_u_700hPa",
-        "shap": -1.19558,
-        "value": -4.8835,
-        "direction": "decreases_risk"
-      },
-      {
         "feature": "CAPE",
-        "shap": -0.80598,
-        "value": 0.0,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "rf_std_7d",
-        "shap": -0.71111,
+        "shap": -0.8416,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "RF",
-        "shap": -0.69859,
-        "value": 0.0,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "DRNRF",
-        "shap": -0.67118,
-        "value": 0.0,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "TOTALS_TOTALS",
-        "shap": -0.63901,
-        "value": 27.3459,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_CAPE",
-        "shap": -0.61884,
+        "shap": -0.78953,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "ts_any_yesterday",
-        "shap": -0.60526,
+        "shap": -0.74298,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "ERA5_t_500hPa",
-        "shap": -0.53349,
-        "value": 269.1948,
+        "feature": "rf_std_7d",
+        "shap": -0.73439,
+        "value": 0.0,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "TOTALS_TOTALS",
+        "shap": -0.71388,
+        "value": 37.8353,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "DRNRF",
+        "shap": -0.68421,
+        "value": 0.0,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_CAPE",
+        "shap": -0.66378,
+        "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "K_INDEX",
-        "shap": -0.50691,
-        "value": -8.0854,
+        "shap": -0.56336,
+        "value": 1.4589,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "ERA5_t_500hPa",
+        "shap": -0.53982,
+        "value": 269.5804,
         "direction": "decreases_risk"
       },
       {
         "feature": "MIN_lag1",
-        "shap": -0.4911,
+        "shap": -0.52064,
         "value": 20.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_v_500hPa",
-        "shap": -0.42597,
-        "value": -3.2376,
+        "shap": -0.46587,
+        "value": -3.8,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "wet_bulb_potential_temp",
+        "shap": -0.44618,
+        "value": 0.0,
         "direction": "decreases_risk"
       }
     ],
-    "computed_at": "2026-12-13 15:49 IST"
+    "computed_at": "2026-12-14 01:55 IST"
   },
   "2": {
     "slot": 2,
     "model_used": "nowcast_slot2_xgb_v6_temporal.pkl",
-    "prob": 0.0005,
+    "prob": 0.0008,
     "threshold": 0.13,
     "base_value": 1.4007,
     "top_features": [
       {
         "feature": "K_INDEX",
-        "shap": -1.14079,
-        "value": -8.0854,
+        "shap": -1.16461,
+        "value": 1.4589,
         "direction": "decreases_risk"
       },
       {
         "feature": "CAPE",
-        "shap": -1.11465,
+        "shap": -1.08404,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "TOTALS_TOTALS",
-        "shap": -0.90643,
-        "value": 27.3459,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "ERA5_v_850hPa",
-        "shap": -0.57778,
-        "value": 2.9659,
+        "shap": -0.88745,
+        "value": 37.8353,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_T2M",
-        "shap": 0.53273,
-        "value": 289.51,
+        "shap": 0.61302,
+        "value": 291.3739,
         "direction": "increases_risk"
       },
       {
-        "feature": "ERA5_CAPE",
-        "shap": -0.50375,
-        "value": 0.0,
+        "feature": "ERA5_v_850hPa",
+        "shap": -0.58528,
+        "value": 2.3413,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_q_500hPa",
-        "shap": -0.47736,
-        "value": 0.0005,
+        "shap": -0.48447,
+        "value": 0.0002,
         "direction": "decreases_risk"
       },
       {
-        "feature": "SSH",
-        "shap": -0.30101,
-        "value": 300.0,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "doy_cos",
-        "shap": -0.29878,
-        "value": 0.9524,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "RF_3d",
-        "shap": -0.29656,
+        "feature": "ERA5_CAPE",
+        "shap": -0.4839,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "LIFTED_INDEX",
-        "shap": -0.29032,
-        "value": 8.2506,
+        "feature": "doy_cos",
+        "shap": -0.31427,
+        "value": 0.9575,
         "direction": "decreases_risk"
       },
       {
         "feature": "DOY_cos",
-        "shap": -0.28766,
-        "value": 0.9524,
+        "shap": -0.31096,
+        "value": 0.9575,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "LIFTED_INDEX",
+        "shap": -0.29764,
+        "value": 4.3104,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "MIN",
+        "shap": -0.28436,
+        "value": 20.0,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "SSH",
+        "shap": -0.28269,
+        "value": 300.0,
         "direction": "decreases_risk"
       }
     ],
-    "computed_at": "2026-12-13 15:49 IST"
+    "computed_at": "2026-12-14 01:55 IST"
   },
   "3": {
     "slot": 3,
     "model_used": "nowcast_slot3_xgb_v6_temporal.pkl",
-    "prob": 0.0007,
+    "prob": 0.0008,
     "threshold": 0.12,
     "base_value": 3.0765,
     "top_features": [
       {
         "feature": "K_INDEX",
-        "shap": -1.22772,
-        "value": -8.0854,
-        "direction": "decreases_risk"
-      },
-      {
-        "feature": "TOTALS_TOTALS",
-        "shap": -0.87809,
-        "value": 27.3459,
+        "shap": -1.29541,
+        "value": 1.4589,
         "direction": "decreases_risk"
       },
       {
         "feature": "LIFTED_INDEX",
-        "shap": -0.87003,
-        "value": 8.2506,
+        "shap": -0.93225,
+        "value": 4.3104,
+        "direction": "decreases_risk"
+      },
+      {
+        "feature": "TOTALS_TOTALS",
+        "shap": -0.92225,
+        "value": 37.8353,
         "direction": "decreases_risk"
       },
       {
         "feature": "CAPE",
-        "shap": -0.77231,
+        "shap": -0.78013,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "MIN",
-        "shap": -0.76842,
+        "shap": -0.74856,
         "value": 20.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_CAPE",
-        "shap": -0.59471,
+        "shap": -0.59002,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_q_500hPa",
-        "shap": -0.43747,
-        "value": 0.0005,
+        "shap": -0.45643,
+        "value": 0.0002,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_T2M",
-        "shap": -0.39358,
-        "value": 289.51,
+        "shap": -0.38978,
+        "value": 291.3739,
         "direction": "decreases_risk"
       },
       {
         "feature": "ERA5_D2M",
-        "shap": -0.357,
-        "value": 286.6709,
+        "shap": -0.35402,
+        "value": 289.7224,
         "direction": "decreases_risk"
       },
       {
         "feature": "MIN_3d_avg",
-        "shap": -0.31974,
+        "shap": -0.30117,
         "value": 20.0,
         "direction": "decreases_risk"
       },
       {
         "feature": "wet_bulb_potential_temp",
-        "shap": -0.29191,
+        "shap": -0.29327,
         "value": 0.0,
         "direction": "decreases_risk"
       },
       {
-        "feature": "EVP",
-        "shap": -0.273,
-        "value": 5.0,
+        "feature": "ERA5_SP",
+        "shap": -0.27499,
+        "value": 91448.8281,
         "direction": "decreases_risk"
       }
     ],
-    "computed_at": "2026-12-13 15:49 IST"
+    "computed_at": "2026-12-14 01:55 IST"
   }
 }
