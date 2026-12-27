@@ -1,19 +1,19 @@
 {
-  "generated_at_utc": "2026-12-27T12:10:02Z",
-  "generated_at_ist": "2026-12-27 17:40 IST",
+  "generated_at_utc": "2026-12-27T16:58:32Z",
+  "generated_at_ist": "2026-12-27 22:28 IST",
   "components": {
     "gfs": {
-      "status": "OK",
-      "cycle": "2026-12-26 06Z f012",
-      "fetched_utc": "2026-12-26 16:19",
-      "staleness": "STALE (1191m)",
-      "rows": 4
+      "status": "MISSING",
+      "cycle": "N/A",
+      "fetched_utc": "",
+      "staleness": "UNKNOWN",
+      "rows": 0
     },
     "himawari9": {
       "status": "OK",
-      "timestamp_utc": "2026-12-27T12:00:00",
+      "timestamp_utc": "2026-12-27T16:50:00",
       "storm_detected": false,
-      "min_bt_50km": -20.95,
+      "min_bt_50km": -12.03,
       "staleness": "UNKNOWN"
     },
     "upper_air": {
