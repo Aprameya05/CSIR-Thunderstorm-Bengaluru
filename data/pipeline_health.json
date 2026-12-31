@@ -1,29 +1,28 @@
 {
-  "generated_at_utc": "2026-12-31T17:53:24Z",
-  "generated_at_ist": "2026-12-31 23:23 IST",
+  "generated_at_utc": "2026-12-31T21:51:52Z",
+  "generated_at_ist": "2027-01-01 03:21 IST",
   "components": {
     "gfs": {
-      "status": "MISSING",
-      "cycle": "N/A",
-      "fetched_utc": "",
-      "staleness": "UNKNOWN",
-      "rows": 0
+      "status": "OK",
+      "cycle": "2026-12-31 06Z f012",
+      "fetched_utc": "2026-12-31 17:53",
+      "staleness": "FRESH",
+      "rows": 2
     },
     "himawari9": {
       "status": "OK",
-      "timestamp_utc": "2026-12-31T17:40:00",
+      "timestamp_utc": "2026-12-31T21:40:00",
       "storm_detected": false,
-      "min_bt_50km": -35.79,
+      "min_bt_50km": null,
       "staleness": "UNKNOWN"
     },
     "upper_air": {
       "status": "OK",
       "slots_available": [
         0,
-        1,
-        2
+        1
       ],
-      "n_slots": 3
+      "n_slots": 2
     },
     "metar": {
       "status": "OK"
