@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T22:13:52Z",
-  "generated_at_ist": "2027-01-02 03:43 IST",
+  "generated_at_utc": "2027-01-01T22:54:51Z",
+  "generated_at_ist": "2027-01-02 04:24 IST",
   "components": {
     "gfs": {
       "status": "OK",
@@ -11,9 +11,9 @@
     },
     "himawari9": {
       "status": "OK",
-      "timestamp_utc": "2027-01-01T22:00:00",
+      "timestamp_utc": "2027-01-01T22:40:00",
       "storm_detected": false,
-      "min_bt_50km": 10.42,
+      "min_bt_50km": 10.31,
       "staleness": "UNKNOWN"
     },
     "upper_air": {
